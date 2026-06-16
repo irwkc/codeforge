@@ -6,9 +6,17 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "deepseek:setup": "bash scripts/setup-deepseek.sh",
+    "deepseek:login": "bash scripts/setup-deepseek.sh && cd services/deepseek-free-api && node server.mjs --login",
+    "deepseek:proxy": "bash scripts/setup-deepseek.sh && cd services/deepseek-free-api && node server.mjs"
   },
   "dependencies": {
+    "@gitlawb/openclaude": "^0.19.0",
+    "framer-motion": "^12.40.0",
+    "highlight.js": "^11.11.1",
+    "jszip": "^3.10.1",
+    "lucide-react": "^1.20.0",
     "next": "16.2.9",
     "react": "19.2.4",
     "react-dom": "19.2.4"
